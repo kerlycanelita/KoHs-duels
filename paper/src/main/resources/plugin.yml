@@ -1,0 +1,39 @@
+name: DuelsKoHs
+version: '${version}'
+main: com.kohs.duels.DuelsKoHsPlugin
+api-version: '1.21'
+authors:
+  - KoHs
+description: Sistema de duelos KoHs por items con economía opcional
+softdepend:
+  - Vault
+
+commands:
+  kohsduel:
+    description: Enviar solicitud de duelo KoHs
+    usage: /<command> <jugador|help>
+    permission: duelskohs.use
+  kohsacept:
+    description: Aceptar solicitud de duelo
+    usage: /<command> <jugador>
+    permission: duelskohs.use
+  kohsdeny:
+    description: Rechazar solicitud de duelo
+    usage: /<command> <jugador>
+    permission: duelskohs.use
+  kohsreload:
+    description: Recargar configuración del plugin
+    usage: /<command>
+    permission: duelskohs.admin
+  kohssetup:
+    description: Configurar arenas desde el juego
+    usage: /<command> <help|arena|reload|save>
+    permission: duelskohs.admin
+
+permissions:
+  duelskohs.use:
+    description: Permite usar el sistema de duelos
+    default: true
+  duelskohs.admin:
+    description: Permite recargar config y bypass de restricciones
+    default: op

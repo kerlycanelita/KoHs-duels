@@ -1,0 +1,130 @@
+# DuelsKoHs - Configuración
+# Plugin de duelos por items para servidores KoHs
+
+enabled: true
+
+# Configuración de solicitudes
+request:
+  expireSeconds: 30
+  cooldownSeconds: 10
+
+# Economía (requiere Vault)
+economy:
+  enabled: true
+  losePercent: 0.20
+  rounding: "FLOOR"
+
+# Loot del perdedor
+loot:
+  enabled: true
+  shulkerMaterial: "BLACK_SHULKER_BOX"
+  dropMultipleShulkersIfNeeded: true
+  cooldownSeconds: 15
+
+# Teleport y countdown
+teleport:
+  countdownSeconds: 4
+  returnLoserToPrevious: true
+  # Ubicación alternativa para perdedores (si returnLoserToPrevious es false)
+  loserReturn:
+    enabled: false
+    world: "world"
+    x: 0.0
+    y: 100.0
+    z: 0.0
+    yaw: 0.0
+    pitch: 0.0
+
+# Bloqueo de comandos durante duelo
+commandBlock:
+  enabled: true
+  blockedPrefixes:
+    - "/warp"
+    - "/shop"
+    - "/pv"
+    - "/spawn"
+    - "/home"
+    - "/tpa"
+    - "/tp"
+    - "/back"
+    - "/rtp"
+    - "/sethome"
+    - "/tpaccept"
+    - "/tphere"
+
+# Restricciones
+restrictions:
+  blockCreative: true
+  blockSpectator: true
+
+# Arenas de duelo
+arenas:
+  defaultArena: "arena1"
+  list:
+    arena1:
+      enabled: true
+      world: "world"
+      warningSpawn1:
+        x: 0.0
+        y: 100.0
+        z: 0.0
+        yaw: 90.0
+        pitch: 0.0
+      warningSpawn2:
+        x: 10.0
+        y: 100.0
+        z: 0.0
+        yaw: -90.0
+        pitch: 0.0
+      fightSpawn1:
+        x: 0.0
+        y: 80.0
+        z: 0.0
+        yaw: 90.0
+        pitch: 0.0
+      fightSpawn2:
+        x: 10.0
+        y: 80.0
+        z: 0.0
+        yaw: -90.0
+        pitch: 0.0
+
+# Mensajes (español)
+messages:
+  prefix: "§8[§6KoHs§8] §r"
+  duel-sent: "§a⚔ Solicitud de duelo enviada a §e{player}§a. Expira en §e{seconds}s§a."
+  duel-received: "§a⚔ §e{player} §ate envió un duelo KoHs (por items)."
+  duel-expired: "§cLa solicitud de duelo con §e{player} §cha expirado."
+  duel-accepted: "§a¡Duelo aceptado! Preparándose..."
+  duel-denied: "§cHas rechazado el duelo de §e{player}§c."
+  duel-denied-target: "§c{player} rechazó tu solicitud de duelo."
+  duel-cooldown: "§cDebes esperar §e{seconds}s §cantes de enviar otra solicitud."
+  duel-already-pending: "§cYa tienes una solicitud pendiente con este jugador."
+  duel-in-duel: "§cNo puedes hacer eso mientras estás en un duelo."
+  duel-target-in-duel: "§c{player} ya está en un duelo."
+  duel-self: "§cNo puedes retarte a ti mismo."
+  duel-not-found: "§cNo tienes solicitud pendiente de §e{player}§c."
+  duel-creative: "§cNo puedes duelear en modo creativo."
+  duel-spectator: "§cNo puedes duelear en modo espectador."
+  duel-warning: "§c⚠ Duelo KoHs iniciado. No puedes escapar. En §e{seconds} segundos §cempieza..."
+  duel-start: "§a¡PELEA!"
+  duel-win: "§6🏆 §e{winner} §6mató a §c{loser} §6en KoHs Duel (duelo por items)"
+  duel-lose-money: "§cPerdiste §e${amount} §c({percent}%)."
+  duel-win-money: "§aTu rival perdió §e${amount} §a({percent}%)."
+  duel-quit-lose: "§c{player} se desconectó y perdió el duelo."
+  command-blocked: "§cNo puedes usar ese comando durante un duelo."
+  teleport-blocked: "§cNo puedes teleportarte durante un duelo."
+  no-permission: "§cNo tienes permiso para hacer eso."
+  player-not-found: "§cJugador no encontrado."
+  config-reloaded: "§aConfiguración recargada correctamente."
+  no-arenas: "§cNo hay arenas disponibles."
+  plugin-disabled: "§cEl sistema de duelos está deshabilitado."
+  loot-collecting: "§a¡Tienes §e{seconds} segundos §apara recoger el loot!"
+  returned-location: "§aRegresaste a tu ubicación anterior."
+  arena-created: "§aArena §e{arena} §acreada correctamente."
+  arena-updated: "§aArena §e{arena}§a: §e{field} §aguardado."
+  arena-not-found: "§cArena §e{arena} §cno encontrada."
+  arena-enabled: "§aArena §e{arena} §ahabilitada."
+  arena-disabled: "§cArena §e{arena} §cdeshabilitada."
+  arena-default-set: "§aArena por defecto: §e{arena}"
+  config-saved: "§aConfiguración guardada correctamente."

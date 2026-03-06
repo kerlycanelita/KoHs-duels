@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+**/.gradle/
+**/build/
+**/bin/
+**/out/
+
+# Java
+**/*.class
+**/*.log
+
+# Packaged artifacts
+**/*.jar
+**/*.war
+**/*.zip
+
+# IDE/editor
+.idea/
+.vscode/
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store
